@@ -7,9 +7,7 @@
   <link rel="stylesheet" href="styles.css">
   <link href="https://fonts.googleapis.com/css?family=Arvo" rel="stylesheet">
 </head>
-
 <body>
-
   <h1 id="title">Drum 🥁 Kit</h1>
   <div class="set">
     <button class="w drum">w</button>
@@ -20,11 +18,14 @@
     <button class="k drum">k</button>
     <button class="l drum">l</button>
   </div>
-
-
   <footer>
     Made with ❤️ in London.
   </footer>
+  <script src="./index.js"></script>
+  <!-- Khi trình duyệt chạy đến dòng này, nó sẽ đọc file index.js ngay lập tức.
+   Trong file JS, lệnh document.querySelectorAll(".drum") sẽ đi tìm các nút bấm.
+   Tuy nhiên, lúc này các thẻ <button> ở phía dưới chưa hề xuất hiện.
+     Vì vậy, biến drumButtons bị rỗng, và vòng lặp for không có gì để chạy. -->
 </body>
 
 </html>
